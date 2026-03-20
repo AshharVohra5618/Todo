@@ -1,0 +1,33 @@
+.boy{
+    background-color: rgb(133, 129, 129);
+}
+
+#container{
+    background-color: burlywood;
+}
+
+#parent{
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    justify-content: center;
+}
+
+.inp{
+    height: 38px;
+    border-radius: 5px;
+    padding: 10px;
+}
+
+#taskInp{
+    color: white;
+    background-color: black;
+}
+
+#list{
+    color: blue;
+}
+
+.todo{
+    color: rgb(61, 30, 30);
+}
